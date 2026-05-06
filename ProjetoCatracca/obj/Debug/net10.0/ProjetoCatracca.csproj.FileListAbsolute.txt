@@ -1,0 +1,14 @@
+/workspaces/dotnet-codespaces/ProjetoCatracca/bin/Debug/net10.0/ProjetoCatracca
+/workspaces/dotnet-codespaces/ProjetoCatracca/bin/Debug/net10.0/ProjetoCatracca.deps.json
+/workspaces/dotnet-codespaces/ProjetoCatracca/bin/Debug/net10.0/ProjetoCatracca.runtimeconfig.json
+/workspaces/dotnet-codespaces/ProjetoCatracca/bin/Debug/net10.0/ProjetoCatracca.dll
+/workspaces/dotnet-codespaces/ProjetoCatracca/bin/Debug/net10.0/ProjetoCatracca.pdb
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.AssemblyInfoInputs.cache
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.AssemblyInfo.cs
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.dll
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/refint/ProjetoCatracca.dll
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.pdb
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ProjetoCatracca.genruntimeconfig.cache
+/workspaces/dotnet-codespaces/ProjetoCatracca/obj/Debug/net10.0/ref/ProjetoCatracca.dll
