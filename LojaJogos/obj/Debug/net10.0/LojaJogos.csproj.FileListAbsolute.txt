@@ -1,0 +1,15 @@
+/workspaces/dotnet-codespaces/LojaJogos/bin/Debug/net10.0/LojaJogos
+/workspaces/dotnet-codespaces/LojaJogos/bin/Debug/net10.0/LojaJogos.deps.json
+/workspaces/dotnet-codespaces/LojaJogos/bin/Debug/net10.0/LojaJogos.runtimeconfig.json
+/workspaces/dotnet-codespaces/LojaJogos/bin/Debug/net10.0/LojaJogos.dll
+/workspaces/dotnet-codespaces/LojaJogos/bin/Debug/net10.0/LojaJogos.pdb
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.AssemblyInfoInputs.cache
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.AssemblyInfo.cs
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.sourcelink.json
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.dll
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/refint/LojaJogos.dll
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.pdb
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/LojaJogos.genruntimeconfig.cache
+/workspaces/dotnet-codespaces/LojaJogos/obj/Debug/net10.0/ref/LojaJogos.dll
