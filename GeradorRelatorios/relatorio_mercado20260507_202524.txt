@@ -1,0 +1,7 @@
+RELATORIO MERCADO
+=================
+Doces| Chocolate | 100 unidades | valor em estoque: R$ 550.00
+Carne| Alcatra | 15 unidades | valor em estoque: R$ 675.00
+Bebidas| Refrigerante | 200 unidades | valor em estoque: R$ 1600.00
+Carne| Patinho | 5 unidades | valor em estoque: R$ 160.00
+Valor total do estoque: R$ 2985.00

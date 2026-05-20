@@ -1,0 +1,3 @@
+DADOS_VENDA|MKT-5512|Carlos Souza|44455566611|2026-05-08
+ITEM|Cadeira Gamer Pro|1200.00|1
+PAGAMENTO|BoletoBancario

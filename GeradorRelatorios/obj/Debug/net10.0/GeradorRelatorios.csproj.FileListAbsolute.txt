@@ -1,0 +1,15 @@
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.AssemblyInfoInputs.cache
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.AssemblyInfo.cs
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.sourcelink.json
+/workspaces/dotnet-codespaces/GeradorRelatorios/bin/Debug/net10.0/GeradorRelatorios
+/workspaces/dotnet-codespaces/GeradorRelatorios/bin/Debug/net10.0/GeradorRelatorios.deps.json
+/workspaces/dotnet-codespaces/GeradorRelatorios/bin/Debug/net10.0/GeradorRelatorios.runtimeconfig.json
+/workspaces/dotnet-codespaces/GeradorRelatorios/bin/Debug/net10.0/GeradorRelatorios.dll
+/workspaces/dotnet-codespaces/GeradorRelatorios/bin/Debug/net10.0/GeradorRelatorios.pdb
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.dll
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/refint/GeradorRelatorios.dll
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.pdb
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/GeradorRelatorios.genruntimeconfig.cache
+/workspaces/dotnet-codespaces/GeradorRelatorios/obj/Debug/net10.0/ref/GeradorRelatorios.dll

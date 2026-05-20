@@ -49,13 +49,8 @@ public class BilheteUnicoEstudante : Bilhete
     
     public override bool PassarBilhete(int numeroVeiculo)
     {   
-        if(!Integracao.ContainsKey(numeroVeiculo))
-        {
-            return base.PassarBilhete(numeroVeiculo);
-        }
-
         TimeSpan tempoPassado = DateTime.Now - Integracao[numeroVeiculo];
-        if(!Integracao.ContainsKey(numeroVeiculo) || tempoPassado.TotalMinutes > 120)
+        if(tempoPassado.TotalMinutes > 120)
         {
             return base.PassarBilhete(numeroVeiculo);
         }
@@ -87,7 +82,7 @@ public class BilheteUnicoComum : Bilhete
         }
 
         TimeSpan tempoPassado = DateTime.Now - Integracao[numeroVeiculo];
-        if(!Integracao.ContainsKey(numeroVeiculo) || tempoPassado.TotalMinutes > 180)
+        if(tempoPassado.TotalMinutes > 180)
         {
             return base.PassarBilhete(numeroVeiculo);
         }

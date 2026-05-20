@@ -1,0 +1,15 @@
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.AssemblyInfoInputs.cache
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.AssemblyInfo.cs
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.sourcelink.json
+/workspaces/dotnet-codespaces/IntegradorVendas/bin/Debug/net10.0/IntegradorVendas
+/workspaces/dotnet-codespaces/IntegradorVendas/bin/Debug/net10.0/IntegradorVendas.deps.json
+/workspaces/dotnet-codespaces/IntegradorVendas/bin/Debug/net10.0/IntegradorVendas.runtimeconfig.json
+/workspaces/dotnet-codespaces/IntegradorVendas/bin/Debug/net10.0/IntegradorVendas.dll
+/workspaces/dotnet-codespaces/IntegradorVendas/bin/Debug/net10.0/IntegradorVendas.pdb
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.dll
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/refint/IntegradorVendas.dll
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.pdb
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/IntegradorVendas.genruntimeconfig.cache
+/workspaces/dotnet-codespaces/IntegradorVendas/obj/Debug/net10.0/ref/IntegradorVendas.dll

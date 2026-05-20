@@ -1,0 +1,13 @@
+{
+  "id_transacao": "SITE-12345",
+  "cliente_nome": "Malcom Barbosa",
+  "documento": "12345678901",
+  "metodo_pagamento": "CartaoCredito",
+  "itens": [
+    {
+      "produto": "Teclado Mecânico RGB",
+      "preco_unitario": 350.00,
+      "quantidade": 1
+    }
+  ]
+}

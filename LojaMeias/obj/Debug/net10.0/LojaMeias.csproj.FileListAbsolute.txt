@@ -1,0 +1,15 @@
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.AssemblyInfoInputs.cache
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.AssemblyInfo.cs
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.sourcelink.json
+/workspaces/dotnet-codespaces/LojaMeias/bin/Debug/net10.0/LojaMeias
+/workspaces/dotnet-codespaces/LojaMeias/bin/Debug/net10.0/LojaMeias.deps.json
+/workspaces/dotnet-codespaces/LojaMeias/bin/Debug/net10.0/LojaMeias.runtimeconfig.json
+/workspaces/dotnet-codespaces/LojaMeias/bin/Debug/net10.0/LojaMeias.dll
+/workspaces/dotnet-codespaces/LojaMeias/bin/Debug/net10.0/LojaMeias.pdb
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.dll
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/refint/LojaMeias.dll
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.pdb
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/LojaMeias.genruntimeconfig.cache
+/workspaces/dotnet-codespaces/LojaMeias/obj/Debug/net10.0/ref/LojaMeias.dll

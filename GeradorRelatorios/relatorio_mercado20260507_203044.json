@@ -1,0 +1,20 @@
+{
+  "DataGeracao": "2026-05-07T20:30:44.0993869+00:00",
+  "TotalGeralEstoque": 835.00,
+  "Produto": [
+    {
+      "NomeProduto": "Alcatra",
+      "Categoria": "Carne",
+      "DataValidade": "2026-05-20T00:00:00",
+      "Preco": 45.00,
+      "QuantidadeEstoque": 15
+    },
+    {
+      "NomeProduto": "Patinho",
+      "Categoria": "Carne",
+      "DataValidade": "2026-05-18T00:00:00",
+      "Preco": 32.00,
+      "QuantidadeEstoque": 5
+    }
+  ]
+}
